@@ -1,0 +1,4 @@
+com\nicolas\inventariocrud\InventarioCRUD.class
+com\nicolas\inventariocrud\ProductoDAO.class
+com\nicolas\inventariocrud\ConexionBD.class
+com\nicolas\inventariocrud\Producto.class
